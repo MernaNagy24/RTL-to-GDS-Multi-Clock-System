@@ -1,7 +1,5 @@
-# RTL-to-GDS-Multi-Clock-System
-RTL-to-GDSII implementation of a low-power configurable multi-clock digital system (UART, Async FIFO, ALU, Register File, Clock Gating) using Verilog, Design Compiler, SpyGlass, and Formality.
 # Low-Power Configurable Multi-Clock Digital System (RTL-to-GDS)
-
+ 
 ## Overview
 
 This project implements a complete RTL-to-GDSII flow for a low-power configurable multi-clock digital system in Verilog HDL consisting of:
